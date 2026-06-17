@@ -1,0 +1,16 @@
+{
+  "name": "sauce_demo",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "test": "playwright test --project=SauceLabs"
+  },
+  "author": "Miftah Ramadhan",
+  "devDependencies": {
+    "@playwright/test": "^1.61.0",
+    "@types/node": "^25.9.3",
+    "typescript": "^5.5.3",
+    "dotenv": "^16.3.1"
+  },
+  "private": true
+}
